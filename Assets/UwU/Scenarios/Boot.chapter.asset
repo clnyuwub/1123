@@ -44,9 +44,41 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u4E09\u7B20"
+      - "\u4E09\u7B20"
+      - "\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u4E09\u7B20.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u827E\u502B"
+      - "\u827E\u502B"
+      - "\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u827E\u502B.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/UwU/Scenarios/UwU.xls:Character
     type: 1
-    textLength: 166
+    textLength: 192
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 155c78acbb5a43340ad7611ab945e4b5, type: 3}
   - rows:
@@ -72,9 +104,39 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u8857\u9053"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u8857\u9053.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u8857\u90532"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1.8
+      - 
+      - "\u8857\u90532.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/UwU/Scenarios/UwU.xls:Texture
     type: 1
-    textLength: 112
+    textLength: 137
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 155c78acbb5a43340ad7611ab945e4b5, type: 3}
   - rows:
@@ -115,9 +177,42 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u4E2D\u9593"
+      - Character
+      - 0
+      - -80
+      - 200
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - "\u5DE6"
+      - Character
+      - -300
+      - -80
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - "\u53F3"
+      - Character
+      - 300
+      - -80
+      - 190
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/UwU/Scenarios/UwU.xls:Layer
     type: 1
-    textLength: 109
+    textLength: 166
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 155c78acbb5a43340ad7611ab945e4b5, type: 3}
   - rows:
