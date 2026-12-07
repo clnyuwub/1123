@@ -49,19 +49,43 @@ MonoBehaviour:
       strings:
       - "\u4E09\u7B20"
       - "\u4E09\u7B20"
-      - "\u958B\u5FC3"
+      - "\u5FAE\u7B11"
       - 
       - 
       - 
       - 
-      - .5
+      - .45
       - 
       - "\u4E09\u7B20.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5206_\u4E09"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 2
       debugIndex: 2
+      strings:
+      - "\u4E09\u7B20_\u958B\u5FC3"
+      - "\u4E09\u7B20"
+      - "\u958B\u5FC3"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "\u4E09\u7B20_\u958B\u5FC3.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
       strings:
       - "\u827E\u502B"
       - "\u827E\u502B"
@@ -70,15 +94,55 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 
+      - .6
       - 
       - "\u827E\u502B.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/\u5DEE\u5206_\u827E"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - "\u827E\u502B_\u96E3\u904E"
+      - "\u827E\u502B"
+      - "\u96E3\u904E"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u827E\u502B_\u96E3\u904E.png"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u827E\u502B_\u5FAE\u7B11"
+      - "\u827E\u502B"
+      - "\u5FAE\u7B11"
+      - 
+      - 
+      - 
+      - 
+      - .5
+      - 
+      - "\u827E\u502B_\u5FAE\u7B11.png"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/UwU/Scenarios/UwU.xls:Character
     type: 1
-    textLength: 192
+    textLength: 271
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 155c78acbb5a43340ad7611ab945e4b5, type: 3}
   - rows:
@@ -134,9 +198,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - .3
+      - 
+      - Event/Umbrella
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/UwU/Scenarios/UwU.xls:Texture
     type: 1
-    textLength: 137
+    textLength: 166
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 155c78acbb5a43340ad7611ab945e4b5, type: 3}
   - rows:
@@ -379,9 +458,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - BGM
+      - BGM
+      - BGM
+      - BGM.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/UwU/Scenarios/UwU.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 53
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 155c78acbb5a43340ad7611ab945e4b5, type: 3}
   - rows:
